@@ -1,7 +1,7 @@
-# MSCS 634 - Lab 5: Hierarchical and DBSCAN Clustering
+# MSCS 634 - Lab 5 - Clustering Techniques Using DBSCAN and Hierarchical Clustering
 
 **Student:** Nirajan Acharya
-**Course:** MSCS 634 - Data Mining
+**Course:** Advanced Big Data and Data Mining (MSCS-634-M20) 
 
 ---
 
@@ -34,7 +34,7 @@ This lab explores two unsupervised clustering algorithms — **Agglomerative Hie
 | Homogeneity | Higher | Moderate |
 | Completeness | Higher | Moderate |
 
-**Winner for this dataset:** Hierarchical Clustering — the Wine data has compact, roughly spherical clusters that suit Ward linkage well. DBSCAN shines on datasets with irregular shapes or meaningful noise/outlier structure.
+**Winner for this dataset:** Hierarchical Clustering : the Wine data has compact, roughly spherical clusters that suit Ward linkage well. DBSCAN shines on datasets with irregular shapes or meaningful noise/outlier structure.
 
 ---
 
