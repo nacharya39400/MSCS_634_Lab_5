@@ -38,6 +38,12 @@ This lab explores two unsupervised clustering algorithms: **Agglomerative Hierar
 
 ---
 
+## Notebook
+
+[MSCS_634_Lab5_Clustering.ipynb](MSCS_634_Lab5_Clustering.ipynb)
+
+---
+
 ## Visualizations Generated
 
 | File | Description |
@@ -48,6 +54,24 @@ This lab explores two unsupervised clustering algorithms: **Agglomerative Hierar
 | `dbscan_clusters.png` | DBSCAN results across 6 parameter combinations |
 | `dbscan_best_vs_true.png` | Best DBSCAN result side-by-side with true labels |
 | `metrics_comparison.png` | Bar chart comparing metrics for best configs |
+
+### True Wine Classes (PCA)
+![True Classes PCA](true_classes_pca.png)
+
+### Hierarchical Clustering Results
+![Hierarchical Clusters](hierarchical_clusters.png)
+
+### Dendrogram (Ward Linkage)
+![Dendrogram](dendrogram.png)
+
+### DBSCAN Parameter Sweep
+![DBSCAN Clusters](dbscan_clusters.png)
+
+### Best DBSCAN vs True Labels
+![DBSCAN Best vs True](dbscan_best_vs_true.png)
+
+### Metrics Comparison
+![Metrics Comparison](metrics_comparison.png)
 
 ---
 
