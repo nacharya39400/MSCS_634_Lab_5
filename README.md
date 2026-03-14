@@ -1,13 +1,13 @@
 # MSCS 634 - Lab 5 - Clustering Techniques Using DBSCAN and Hierarchical Clustering
 
-**Student:** Nirajan Acharya
+**Name:** Nirajan Acharya
 **Course:** Advanced Big Data and Data Mining (MSCS-634-M20) 
 
 ---
 
 ## Purpose
 
-This lab explores two unsupervised clustering algorithms — **Agglomerative Hierarchical Clustering** and **DBSCAN** — applied to the [Wine dataset](https://scikit-learn.org/stable/datasets/toy_dataset.html#wine-recognition-dataset) from `sklearn`. The goal is to understand how each algorithm partitions data, how parameter choices affect results, and how to evaluate clustering quality without ground-truth labels.
+This lab explores two unsupervised clustering algorithms: **Agglomerative Hierarchical Clustering** and **DBSCAN** — applied to the [Wine dataset](https://scikit-learn.org/stable/datasets/toy_dataset.html#wine-recognition-dataset) from `sklearn`. The goal is to understand how each algorithm partitions data, how parameter choices affect results, and how to evaluate clustering quality without ground-truth labels.
 
 ---
 
